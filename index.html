@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="The portfolio of Mikayla Ballowe, a software engineer in Charlotte, NC."
+    />
+    <meta name="theme-color" content="#f6f3e8" />
+    <title>Mikayla Ballowe — Software Engineer in Charlotte, NC</title>
+    <link rel="icon" type="image/png" href="./assets/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Mikayla Ballowe, home">
+        <img class="brand-logo" src="./assets/logo.png" alt="" />
+        <span>Mikayla Ballowe<span class="brand-period">.</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle-label">Menu</span>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero page-width" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">SOFTWARE ENGINEER &nbsp;·&nbsp; CHARLOTTE, NC</p>
+          <p class="hero-description">
+            Hey, I’m <strong>Mikayla Ballowe</strong> — a software engineer in Charlotte,
+            NC. I enjoy turning ideas into useful, dependable experiences on the web.
+          </p>
+          <a class="text-link" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+        </div>
+        
+        <div class="hero-foot">
+          <span>SOFTWARE ENGINEERING &nbsp;·&nbsp; CHARLOTTE, NC</span>
+          <span>SCROLL TO DISCOVER &nbsp; ↓</span>
+        </div>
+      </section>
+
+      <section class="work-section page-width" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">A RECENT BUILD</p>
+            <h2 id="work-title">Featured project<span class="brand-period">.</span></h2>
+          </div>
+          <p class="section-note">Useful software,<br />built around people.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-card-wide">
+            <a class="project-image project-image-one" href="./craigslist-project.html" aria-label="Read the Craigslist redesign case study">
+              <span class="project-image-label">VIEW CASE STUDY <span aria-hidden="true">↗</span></span>
+              <span class="mock-window">
+                <span class="mock-topbar"><i></i><i></i><i></i><b>craigslist redesign</b></span>
+                <span class="mock-content mock-content-one">
+                  <span class="mock-kicker">CRAIGSLIST</span>
+                  <span class="mock-title">Find something nearby</span>
+                  <span class="mock-search">⌕ &nbsp; Search craigslist</span>
+                  <span class="mock-categories">
+                    <span>For Sale</span><span>Services</span><span>Jobs</span>
+                    <span>Community</span><span>Discussion</span><span>Events</span>
+                  </span>
+                </span>
+              </span>
+            </a>
+            <div class="project-meta">
+              <div>
+                <h3><a class="project-title-link" href="./craigslist-project.html">Craigslist redesign</a></h3>
+                <p>A refreshed Craigslist experience with a more approachable interface and clearer category browsing.</p>
+                <a class="project-case-link" href="./craigslist-project.html">Read the case study <span aria-hidden="true">↗</span></a>
+              </div>
+              <span class="project-type">WEB APPLICATION &nbsp;·&nbsp; RESPONSIVE UI</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="about-inner page-width">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <div class="about-content">
+            <h2 id="about-title">Curious by nature.<br /><span class="serif-word">Engineer by trade.</span></h2>
+            <div class="about-text">
+              <p>
+                I’m a software engineer based in Charlotte, NC. I like solving practical
+                problems, learning how systems fit together, and building web experiences
+                that are clear and dependable.
+              </p>
+            </div>
+          </div>
+          <div class="about-bottom">
+            <span>GOOD WORK IS A TEAM SPORT.</span>
+            <span>LET’S BUILD SOMETHING TOGETHER.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section page-width" id="contact" aria-labelledby="contact-title">
+        <p class="eyebrow">HAVE SOMETHING GOOD IN MIND?</p>
+        <h2 id="contact-title">Let’s make it<br /><span class="serif-word">happen.</span></h2>
+        <p class="contact-copy">Have a project, an idea, or just want to say hello? My inbox is open.</p>
+        <a class="contact-button" href="mailto:mballa26@uncc.edu">mballa26@uncc.edu <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="brand footer-brand" href="#top" aria-label="Mikayla Ballowe logo, back to top">
+        <img class="brand-logo" src="./assets/logo.png" alt="" />
+      </a>
+      <span>© <span id="year"></span> MIKAYLA BALLOWE. MADE WITH INTENTION.</span>
+      <a class="back-to-top" href="#top">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>
